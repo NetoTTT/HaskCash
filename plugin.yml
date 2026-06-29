@@ -1,0 +1,25 @@
+name: HaskCash
+version: 1.0.0
+main: com.hask.cash.HaskCash
+author: HaskDev
+description: Sistema de moeda premium (Cash)
+softdepend: [PlaceholderAPI]
+
+commands:
+  cash:
+    description: Gerencia seu saldo de Cash
+    aliases: [cash]
+    usage: |
+      /cash - Ver saldo
+      /cash give <player> <valor> - Adicionar cash
+      /cash take <player> <valor> - Remover cash
+      /cash set <player> <valor> - Definir cash
+      /cash top - Ranking de cash
+
+permissions:
+  haskcash.admin:
+    description: Permite gerenciar cash de outros jogadores
+    default: op
+  haskcash.use:
+    description: Permite ver o proprio saldo
+    default: true
